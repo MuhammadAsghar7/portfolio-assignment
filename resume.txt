@@ -1,0 +1,28 @@
+MUHAMMAD ASGHAR
+Beginner Web Developer & AI Learner
+Jalal Pur Jattan, Gujrat, Pakistan
+
+SUMMARY
+Aspiring web developer and AI learner developing practical skills through responsive web pages, rule-based chatbot experiments, AI-generated imagery, and promotional content.
+
+SKILLS
+- HTML
+- CSS and responsive layouts
+- Vanilla JavaScript
+- Rule-based chatbot logic
+- AI image generation
+- AI promotional content
+- Prompt writing
+
+PROJECT EXPERIENCE
+M.A. Jewelry promo visuals
+Created AI-assisted visual and promotional video concepts for a jewelry promotion.
+
+Rule-based chatbots
+Built simple chatbot experiments using predefined rules and conversation flows.
+
+7-day AI image generation
+Practiced image generation and prompt exploration through a week-long creative challenge.
+
+EDUCATION & LEARNING
+Self-directed learning in web development and practical AI creative tools through hands-on projects.
