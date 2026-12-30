@@ -30,7 +30,7 @@ if (whatsappForm instanceof HTMLFormElement) {
     const contact = String(formData.get("contact")).trim();
     const message = String(formData.get("message")).trim();
     const text = `Hello Muhammad, my name is ${name}.\nMy email or phone: ${contact}\n\n${message}`;
-    const whatsappUrl = `https://wa.me/923001234567?text=${encodeURIComponent(text)}`;
+    const whatsappUrl = `https://wa.me/923436072011?text=${encodeURIComponent(text)}`;
     const openedWindow = window.open(whatsappUrl, "_blank");
     const formError = document.querySelector("#form-error");
 
